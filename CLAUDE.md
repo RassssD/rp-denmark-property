@@ -1,6 +1,6 @@
 # rp-denmark-property
 
-Descriptive figures and a retiming estimate from DST EJEN77/EJEN88: intra-family property transfers and the 2024 valuation reset. Scope, outputs and findings are in [README.md](README.md). The original brief is in [docs/spec.md](docs/spec.md).
+Descriptive figures and a retiming estimate from DST EJEN77/EJEN88: intra-family property transfers and the 2024 valuation reset. Scope, outputs and findings are in [README.md](README.md). The original brief is in [docs/spec.md](docs/spec.md). The data sources we can access are surveyed in [docs/data_overview.md](docs/data_overview.md).
 
 ## Running R (LSE machine)
 

@@ -1,6 +1,8 @@
 # Family transfers and the 2024 valuation reset (DST EJEN77/EJEN88)
 
 > 📊 **[Slides (PDF)](output/slides/family_transfers_slides.pdf)**: the main figures with short explanations, plus backup. 16 pages. Rebuilt by [R/08_slides.R](R/08_slides.R).
+>
+> 🗂️ **[Data overview](docs/data_overview.md)**: what Danish property data we can get without contacting anyone (StatBank, Datafordeler, DinGeo/Boliga and others), and what would need register access.
 
 Descriptive figures and one simple retiming estimate from Statistics Denmark's property-sales tables, to motivate two projects:
 
@@ -31,6 +33,7 @@ output/figures/    f1-f11, PNG, 300 dpi
 output/slides/     family_transfers_slides.pdf (from 08)
 output/tables/     retiming_*.csv, checks.csv, sales_by_category.csv, province_episodes*.csv, municipal_valuation_gap.csv
 docs/spec.md       the original brief
+docs/data_overview.md  scoping note: available Danish property data sources
 ```
 
 ## How to run
