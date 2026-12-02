@@ -1,0 +1,25 @@
+period,category,fe,n,slope_pp_per_10pp,se_cluster
+All years,One-family houses,none,363,-0.0679902652887463,0.0607035080479107
+All years,One-family houses,province,363,-0.0597642291343854,0.0690026669616089
+All years,One-family houses,province_year,363,-0.0632296934346037,0.0652444730918474
+All years,Owner-occupied flats,none,334,0.399276183515544,0.0389974946485866
+All years,Owner-occupied flats,province,334,0.357442810105117,0.0313124363325248
+All years,Owner-occupied flats,province_year,334,0.258198212499398,0.0653107350627321
+Before freeze (to 2011),One-family houses,none,209,-0.445904468883374,0.133794222158683
+Before freeze (to 2011),One-family houses,province,209,-0.478088433011863,0.137990968287638
+Before freeze (to 2011),One-family houses,province_year,209,-0.329209825468925,0.166864557283224
+Before freeze (to 2011),Owner-occupied flats,none,194,0.0983112164428916,0.0804005702179683
+Before freeze (to 2011),Owner-occupied flats,province,194,-0.00810496750888938,0.0944628811151411
+Before freeze (to 2011),Owner-occupied flats,province_year,194,-0.121739412715272,0.151441317965486
+Valuations frozen (2012-2023),One-family houses,none,132,-0.251517180423249,0.0815784525838042
+Valuations frozen (2012-2023),One-family houses,province,132,-0.250019144851585,0.105325511752851
+Valuations frozen (2012-2023),One-family houses,province_year,132,0.57778503758717,0.0948673668131431
+Valuations frozen (2012-2023),Owner-occupied flats,none,120,0.550841325811595,0.0980625677826032
+Valuations frozen (2012-2023),Owner-occupied flats,province,120,0.496704369691315,0.0371143341477915
+Valuations frozen (2012-2023),Owner-occupied flats,province_year,120,0.528370887005086,0.148251100649098
+New valuations (2024-),One-family houses,none,22,-0.152676905738921,0.0376734416549223
+New valuations (2024-),One-family houses,province,22,0.23839594754748,0.0862212262862505
+New valuations (2024-),One-family houses,province_year,22,-0.00211752893338683,0.139432776435792
+New valuations (2024-),Owner-occupied flats,none,20,0.243974040172886,0.0875084539719268
+New valuations (2024-),Owner-occupied flats,province,20,0.503167703426404,0.0429082445889555
+New valuations (2024-),Owner-occupied flats,province_year,20,0.676509972170511,0.0576946660522382

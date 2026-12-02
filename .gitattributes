@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Raw downloads are kept byte-for-byte as downloaded (CRLF, latin1): no normalisation
+data/raw/** -text

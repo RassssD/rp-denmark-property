@@ -1,0 +1,9 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# OS / editor
+Thumbs.db
+.DS_Store
